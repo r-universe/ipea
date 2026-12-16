@@ -32,6 +32,12 @@
 [submodule "ipeadatar"]
 	path = ipeadatar
 	url = https://github.com/ipea/ipeadatar
+[submodule "ipeaplot"]
+	path = ipeaplot
+	url = https://github.com/ipea/ipeaplot
+[submodule "metaphonebr"]
+	path = metaphonebr
+	url = https://github.com/ipea/metaphonebr
 [submodule "rosmium"]
 	path = rosmium
 	url = https://github.com/ipea/rosmium
